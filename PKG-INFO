@@ -1,0 +1,19 @@
+Metadata-Version: 2.1
+Name: poka-api
+Version: 0.0.5
+Summary: A python wrapper for the Poka API
+Home-page: https://github.com/prairiesnpr/poka_api
+Author: Ryan Miller
+Author-email: 
+License: UNKNOWN
+Description: # Introduction
+        
+        poka-api is a python wrapper for the Poka API.
+        
+        Install via setup.py or ```pip install --index-url http://nt2346012:8084/simple/ poka-api --trusted-host nt2346012```
+Platform: UNKNOWN
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
